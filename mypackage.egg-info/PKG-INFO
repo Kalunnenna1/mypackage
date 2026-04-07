@@ -1,0 +1,13 @@
+Metadata-Version: 2.1
+Name: mypackage
+Version: 0.1
+Summary: EDSA example python package
+Home-page: https://github.com/<Kalunnenna1>/<package-name>
+Author: <Nnenna Kalu>
+Author-email: <nnennakalualie@yahoo.com>
+License: MIT
+Requires-Dist: numpy
+
+# my package
+
+This library was created as an example of how to publish your own package.
